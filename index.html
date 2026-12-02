@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for Photo Gallery: Vault & Editor by HiveCrawl Studio. No data collected, no internet permission, everything stays on your device.">
+<meta name="color-scheme" content="light dark">
+<title>Privacy Policy · Photo Gallery</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f8f9fa;
+    --raised: #ffffff;
+    --chip: #f1f3f4;
+    --border: #dadce0;
+    --divider: #e8eaed;
+    --text: #202124;
+    --text-2: #5f6368;
+    --muted: #80868b;
+    --accent: #1a73e8;
+    --accent-soft: rgba(26, 115, 232, .08);
+    --accent-line: rgba(26, 115, 232, .22);
+    --grad-a: #4285f4;
+    --grad-b: #1a73e8;
+    --warn: #d93025;
+    --warn-soft: rgba(217, 48, 37, .06);
+    --warn-line: rgba(217, 48, 37, .26);
+    --shadow: 0 1px 2px rgba(60, 64, 67, .06), 0 4px 16px rgba(60, 64, 67, .06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0e10;
+      --surface: #17171a;
+      --raised: #1b1b1e;
+      --chip: #232327;
+      --border: #2a2a2e;
+      --divider: #222226;
+      --text: #e8eaed;
+      --text-2: #bdc1c6;
+      --muted: #9aa0a6;
+      --accent: #8ab4f8;
+      --accent-soft: rgba(138, 180, 248, .08);
+      --accent-line: rgba(138, 180, 248, .24);
+      --grad-a: #8ab4f8;
+      --grad-b: #1a73e8;
+      --warn: #f28b82;
+      --warn-soft: rgba(242, 139, 130, .07);
+      --warn-line: rgba(242, 139, 130, .28);
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 16px rgba(0, 0, 0, .25);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 16px/1.7 Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  code {
+    font: 500 .84em/1.4 "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--chip);
+    padding: 2px 6px;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+  }
+  strong { font-weight: 600; }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+  header.hero {
+    border-bottom: 1px solid var(--divider);
+    background:
+      radial-gradient(900px 320px at 85% -10%, var(--accent-soft), transparent 70%),
+      radial-gradient(600px 260px at -10% 110%, var(--accent-soft), transparent 70%),
+      var(--bg);
+  }
+  .hero .wrap { padding-top: 56px; padding-bottom: 44px; }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 36px; }
+  .mark {
+    width: 44px; height: 44px; border-radius: 13px;
+    background: linear-gradient(135deg, var(--grad-a), var(--grad-b));
+    display: grid; place-items: center;
+    box-shadow: 0 6px 18px rgba(26, 115, 232, .28);
+    flex: none;
+  }
+  .mark svg { width: 24px; height: 24px; }
+  .brand-name { font-weight: 600; font-size: 15px; line-height: 1.3; }
+  .brand-sub { color: var(--muted); font-size: 13px; line-height: 1.3; }
+  .eyebrow {
+    font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 10px;
+  }
+  h1 {
+    font-size: clamp(34px, 7vw, 46px);
+    font-weight: 400;
+    letter-spacing: -.5px;
+    line-height: 1.1;
+    margin: 0 0 16px;
+  }
+  .lede { font-size: 18px; line-height: 1.6; color: var(--text-2); margin: 0 0 24px; max-width: 600px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill {
+    display: inline-flex; align-items: center;
+    font-size: 12.5px; font-weight: 500; letter-spacing: .2px;
+    color: var(--text-2); background: var(--chip);
+    padding: 5px 12px; border-radius: 999px;
+    overflow-wrap: anywhere;
+  }
+
+  .promises {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+    margin: 36px 0 8px;
+  }
+  .card {
+    background: var(--raised);
+    border: 1px solid var(--divider);
+    border-radius: 18px;
+    padding: 18px 18px 16px;
+    box-shadow: var(--shadow);
+  }
+  .card .ico {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: var(--accent-soft); color: var(--accent);
+    display: grid; place-items: center; margin-bottom: 12px;
+  }
+  .card .ico svg { width: 20px; height: 20px; }
+  .card h3 { font-size: 15px; font-weight: 600; margin: 0 0 4px; line-height: 1.35; }
+  .card p { font-size: 14px; line-height: 1.55; color: var(--text-2); margin: 0; }
+
+  nav.toc {
+    margin: 32px 0 8px;
+    padding: 18px 20px;
+    background: var(--surface);
+    border-radius: 18px;
+  }
+  nav.toc .eyebrow { color: var(--muted); }
+  nav.toc ol {
+    margin: 0; padding: 0; list-style: none;
+    columns: 2; column-gap: 24px;
+    counter-reset: toc;
+  }
+  nav.toc li { counter-increment: toc; break-inside: avoid; padding: 3px 0; font-size: 14.5px; }
+  nav.toc li::before {
+    content: counter(toc, decimal-leading-zero);
+    color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums;
+    margin-right: 10px;
+  }
+  nav.toc a { color: var(--text); }
+  nav.toc a:hover { color: var(--accent); }
+
+  main section { padding: 40px 0 4px; scroll-margin-top: 16px; }
+  main section + section { border-top: 1px solid var(--divider); margin-top: 32px; }
+  h2 {
+    font-size: 22px; font-weight: 600; line-height: 1.25;
+    margin: 0 0 14px; letter-spacing: -.1px;
+  }
+  h2 .num {
+    display: block;
+    font-size: 11px; font-weight: 600; letter-spacing: 1.5px;
+    color: var(--accent); margin-bottom: 8px;
+  }
+  h4 { font-size: 15.5px; font-weight: 600; margin: 22px 0 6px; }
+  p { margin: 0 0 14px; }
+  .soft { color: var(--text-2); }
+  ul.list { margin: 0 0 14px; padding: 0; list-style: none; }
+  ul.list li { position: relative; padding: 0 0 10px 22px; }
+  ul.list li::before {
+    content: ""; position: absolute; left: 4px; top: .72em;
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .callout {
+    display: flex; gap: 14px;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-line);
+    border-radius: 16px;
+    padding: 16px 18px; margin: 18px 0;
+  }
+  .callout.warn { background: var(--warn-soft); border-color: var(--warn-line); }
+  .callout svg { width: 20px; height: 20px; flex: none; margin-top: 3px; color: var(--accent); }
+  .callout.warn svg { color: var(--warn); }
+  .callout p { margin: 0; font-size: 15px; }
+
+  .perms { border: 1px solid var(--divider); border-radius: 18px; overflow: hidden; margin: 8px 0 14px; }
+  .perm { display: grid; grid-template-columns: 220px 1fr; gap: 16px; padding: 16px 18px; }
+  .perm + .perm { border-top: 1px solid var(--divider); }
+  .perm .name { font-weight: 600; font-size: 15px; line-height: 1.4; min-width: 0; }
+  .perm .name small { display: block; font-weight: 400; margin-top: 6px; line-height: 1.9; }
+  .perm .why { font-size: 15px; color: var(--text-2); line-height: 1.6; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
+  .chip {
+    font-size: 13px; font-weight: 500; color: var(--text-2);
+    border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px;
+  }
+
+  .contact {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    background: var(--surface); border-radius: 20px; padding: 22px;
+  }
+  .contact .who { font-weight: 600; }
+  .contact .soft { font-size: 14px; margin: 2px 0 0; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: linear-gradient(135deg, #4285f4, #1a73e8);
+    color: #fff; font-weight: 600; font-size: 14.5px;
+    padding: 11px 20px; border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(26, 115, 232, .28);
+    overflow-wrap: anywhere;
+  }
+  .btn:hover { text-decoration: none; filter: brightness(1.06); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+  footer {
+    margin-top: 56px; border-top: 1px solid var(--divider);
+    padding: 24px 0 40px; color: var(--muted); font-size: 13px;
+  }
+  footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+  @media (max-width: 600px) {
+    .hero .wrap { padding-top: 36px; padding-bottom: 32px; }
+    .lede { font-size: 16.5px; }
+    .promises { grid-template-columns: 1fr; }
+    nav.toc ol { columns: 1; }
+    .perm { grid-template-columns: 1fr; gap: 6px; }
+    .contact .btn { width: 100%; justify-content: center; }
+  }
+  @media print {
+    header.hero { background: none; }
+    .card, .btn, .mark { box-shadow: none; }
+    nav.toc { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3.5" y="5" width="17" height="14" rx="3"/>
+          <circle cx="9" cy="10" r="1.6"/>
+          <path d="M20.5 15.5l-4.5-4.5-8 8"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-name">Photo Gallery: Vault &amp; Editor</div>
+        <div class="brand-sub">by HiveCrawl Studio</div>
+      </div>
+    </div>
+
+    <p class="eyebrow">Privacy Policy</p>
+    <h1>Your photos stay yours.</h1>
+    <p class="lede">Photo Gallery collects no personal data and sends nothing off your device. It does not even have
+      Android's internet permission, so it has no way to connect to a server.</p>
+    <div class="meta">
+      <span class="pill">Effective 2 December 2026</span>
+      <span class="pill">App version 1.0</span>
+      <span class="pill">com.hivecrawlstudio.gallery</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="promises">
+    <div class="card">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h3>No data collected</h3>
+      <p>No account, no sign-in, no ads, no analytics and no crash reporting.</p>
+    </div>
+    <div class="card">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M3 3l18 18"/></svg></div>
+      <h3>No internet access</h3>
+      <p>The app is built without the internet permission. Nothing is uploaded, synced or backed up to a cloud.</p>
+    </div>
+    <div class="card">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+      <h3>On-device AI</h3>
+      <p>Search, text recognition, face grouping and places are computed on your phone with bundled models.</p>
+    </div>
+    <div class="card">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.2"/></svg></div>
+      <h3>Encrypted vault</h3>
+      <p>Hidden items are encrypted with AES-GCM using a key that never leaves your phone.</p>
+    </div>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <p class="eyebrow">Contents</p>
+    <ol>
+      <li><a href="#collect">Information we collect</a></li>
+      <li><a href="#on-device">What happens on your device</a></li>
+      <li><a href="#vault">Private vault</a></li>
+      <li><a href="#sharing">Sharing and other apps</a></li>
+      <li><a href="#permissions">Permissions</a></li>
+      <li><a href="#third-party">Third-party components</a></li>
+      <li><a href="#retention">Storage, retention and deletion</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <main>
+
+    <section id="collect">
+      <h2><span class="num">01</span>Information we collect</h2>
+      <p><strong>None.</strong> HiveCrawl Studio does not collect, receive, store, sell or share any personal data or usage
+        data from Photo Gallery. The app does not talk to any server, and we never see your photos, videos,
+        search terms, faces, locations or settings.</p>
+      <p class="soft">There is no account or sign-in, no advertising, no analytics or tracking, no crash reporting and no
+        cloud sync. Because nothing leaves your device, we have no data about you to disclose to anyone.</p>
+    </section>
+
+    <section id="on-device">
+      <h2><span class="num">02</span>What happens on your device</h2>
+      <p>To work as a gallery, the app reads the photos and videos on your phone. All of the processing below happens
+        locally, and anything the app derives from your media is kept only in its private storage.</p>
+
+      <h4>Browsing and organizing</h4>
+      <ul class="list">
+        <li>Your library is shown in a date-grouped grid, albums, favorites and Memories (photos from this day in past years).</li>
+        <li>Media is moved, copied, renamed or deleted only when you ask. Deleted items wait in <em>Recently deleted</em>
+          for 30 days before they are removed permanently.</li>
+      </ul>
+
+      <h4>Editing, collage and video trimming</h4>
+      <ul class="list">
+        <li>Edits, collages and trimmed clips are saved as new files on your device. Your originals are not overwritten.</li>
+      </ul>
+
+      <h4>On-device search and AI</h4>
+      <ul class="list">
+        <li>Subject labels (for example food, beach or pets) and text printed inside photos are recognized with Google ML Kit
+          models bundled inside the app. No image is sent to Google or anyone else.</li>
+        <li>Face grouping detects faces so you can browse photos by person. It does not identify who anyone is, and face
+          data is never shared.</li>
+        <li>The search index is built in the background on your phone and stored in the app's private database.</li>
+      </ul>
+
+      <h4>Places and photo details</h4>
+      <ul class="list">
+        <li>If your photos contain GPS coordinates, the app turns them into place names using an offline city table
+          (GeoNames, CC BY 4.0) shipped inside the app. Your location is never looked up online.</li>
+        <li>Photo details show the EXIF data already stored in the file, such as camera, lens, exposure and capture date.</li>
+      </ul>
+    </section>
+
+    <section id="vault">
+      <h2><span class="num">03</span>Private vault</h2>
+      <p>The vault lets you hide photos and videos from the regular gallery and from other apps.</p>
+      <ul class="list">
+        <li><strong>Encryption.</strong> Vault files and their previews are encrypted at rest with AES-GCM, using a key
+          held in the Android Keystore that cannot be exported from your phone.</li>
+        <li><strong>PIN.</strong> Your vault PIN is stored only as a salted PBKDF2 hash, never in plain text. Repeated
+          wrong attempts trigger a temporary lockout. An optional decoy PIN opens a separate, empty vault.</li>
+        <li><strong>Biometrics.</strong> Fingerprint and face unlock are handled entirely by Android. The app only
+          receives a pass or fail result and never has access to your biometric data.</li>
+        <li><strong>Screen protection.</strong> Screenshots and screen recording are blocked while the vault is open.</li>
+        <li><strong>Encrypted backups.</strong> You can export the vault to a backup file protected by a passphrase you
+          choose. The file is saved only where you pick, and a forgotten passphrase cannot be recovered.</li>
+      </ul>
+      <div class="callout warn" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l9 16H3l9-16z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>
+        <p>Vault items exist only inside this app on this phone. Uninstalling the app or clearing its data permanently
+          deletes them. Create a vault backup or restore items to the gallery first if you want to keep them.</p>
+      </div>
+    </section>
+
+    <section id="sharing">
+      <h2><span class="num">04</span>Sharing and other apps</h2>
+      <ul class="list">
+        <li>Photos and videos are shared only when you tap Share, and only to the app you choose. What that app does with
+          them is governed by its own privacy policy.</li>
+        <li>Turn on <em>Remove location when sharing</em> in Settings to send photos without their GPS coordinates.</li>
+        <li>HEIF photos can be converted to JPEG on your device when the receiving app cannot open HEIF.</li>
+        <li>When another app asks you to pick a photo, it receives only the items you select.</li>
+        <li>Items shared into the vault from another app are added only after you unlock the vault.</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2><span class="num">05</span>Permissions</h2>
+      <p class="soft">The app asks only for what a gallery needs. You can change any permission in Android settings.</p>
+      <div class="perms">
+        <div class="perm">
+          <div class="name">Photos and videos
+            <small><code>READ_MEDIA_IMAGES</code> <code>READ_MEDIA_VIDEO</code> <code>READ_MEDIA_VISUAL_USER_SELECTED</code></small></div>
+          <div class="why">To show, search, edit and organize your library. You can allow access to selected photos
+            only. On Android 12 and older, the equivalent storage permission is used.</div>
+        </div>
+        <div class="perm">
+          <div class="name">Photo location
+            <small><code>ACCESS_MEDIA_LOCATION</code></small></div>
+          <div class="why">To read GPS data already stored in your photos for place grouping and photo details. This is
+            not your device's live location, and it is never shared.</div>
+        </div>
+        <div class="perm">
+          <div class="name">Biometric unlock
+            <small><code>USE_BIOMETRIC</code></small></div>
+          <div class="why">To unlock the vault with fingerprint, face or screen lock. Android performs the check.</div>
+        </div>
+        <div class="perm">
+          <div class="name">Background work
+            <small><code>RECEIVE_BOOT_COMPLETED</code> <code>WAKE_LOCK</code> <code>FOREGROUND_SERVICE</code> <code>ACCESS_NETWORK_STATE</code></small></div>
+          <div class="why">Added by Android's WorkManager library to finish building the search index in the background.
+            The network state permission only reads whether a connection exists; it grants no internet access.</div>
+        </div>
+      </div>
+      <div class="callout" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".6" fill="currentColor"/></svg>
+        <p>The app does <strong>not</strong> request the internet, camera, microphone, contacts or device location permissions.</p>
+      </div>
+    </section>
+
+    <section id="third-party">
+      <h2><span class="num">06</span>Third-party components</h2>
+      <p>The app is built with these libraries and data sets. All of them run on your device.</p>
+      <div class="chips">
+        <span class="chip">Google ML Kit (bundled models)</span>
+        <span class="chip">AndroidX &amp; Jetpack Compose</span>
+        <span class="chip">Media3 ExoPlayer</span>
+        <span class="chip">Coil</span>
+        <span class="chip">Telephoto</span>
+        <span class="chip">GeoNames city data</span>
+      </div>
+      <p class="soft">Bundled ML Kit includes a Google usage-reporting component. Because the app has no internet
+        permission, that component cannot transmit anything. The app contains no advertising or analytics SDKs.</p>
+    </section>
+
+    <section id="retention">
+      <h2><span class="num">07</span>Storage, retention and deletion</h2>
+      <ul class="list">
+        <li>Everything the app creates (search index, thumbnails, settings, recently deleted items and the vault) lives in
+          its private storage on your device.</li>
+        <li>The app is excluded from Android cloud backup, and vault files are excluded from device-to-device transfer.</li>
+        <li>Items in Recently deleted are removed permanently after 30 days, or sooner if you empty it.</li>
+        <li>Uninstalling the app or clearing its storage in Android settings deletes all of this data. Your photos and
+          videos outside the vault are not affected.</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2><span class="num">08</span>Security</h2>
+      <p>Since your data never leaves your device, it is protected by your phone's own security together with the
+        app's private storage, Keystore-backed vault encryption and hashed PIN. Keep a screen lock enabled on your device
+        for the best protection.</p>
+    </section>
+
+    <section id="rights">
+      <h2><span class="num">09</span>Your rights</h2>
+      <p>Privacy laws such as the GDPR and CCPA give you rights to access, correct, delete or export personal data held
+        about you. HiveCrawl Studio holds no personal data about you, so there is nothing for us to access or delete.
+        You stay in full control of everything on your device and can delete it at any time by clearing the app's
+        storage or uninstalling it.</p>
+    </section>
+
+    <section id="children">
+      <h2><span class="num">10</span>Children</h2>
+      <p>The app is not directed at children and collects no data from anyone, including children under 13.</p>
+    </section>
+
+    <section id="changes">
+      <h2><span class="num">11</span>Changes to this policy</h2>
+      <p>If a future version changes how data is handled, this page will be updated before that version is released,
+        and the effective date at the top will change.</p>
+    </section>
+
+    <section id="contact">
+      <h2><span class="num">12</span>Contact</h2>
+      <div class="contact">
+        <div>
+          <div class="who">HiveCrawl Studio</div>
+          <p class="soft">Questions about this policy or the app's privacy</p>
+        </div>
+        <a class="btn" href="mailto:contact@hivecrawlstudio.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+          contact@hivecrawlstudio.com
+        </a>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 HiveCrawl Studio</span>
+    <span>Photo Gallery: Vault &amp; Editor</span>
+  </div>
+</footer>
+
+</body>
+</html>
